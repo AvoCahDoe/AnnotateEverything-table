@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://annotate-everything-bbox.vercel.app/sitemap.xml

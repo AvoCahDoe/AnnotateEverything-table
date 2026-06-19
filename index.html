@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TableBBox — Table Bounding Box Annotation Tool</title>
+    <meta
+      name="description"
+      content="Create table bounding box datasets from PDFs and images. Annotate tables, rows, cells, and captions. Export JSON or ZIP in your browser."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta
+      name="keywords"
+      content="table annotation, bounding boxes, table detection, table structure, PDF labeling, training data, dataset"
+    />
+    <meta property="og:title" content="TableBBox — Table Bounding Box Annotation Tool" />
+    <meta
+      property="og:description"
+      content="Annotate table regions and structure elements in PDFs and images. Export training-ready datasets in your browser."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="__SITE_URL__/favicon.svg" />
+    <meta property="og:url" content="__SITE_URL__/" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="TableBBox — Table Bounding Box Annotation Tool" />
+    <meta
+      name="twitter:description"
+      content="Annotate table regions and structure elements in PDFs and images. Export training-ready datasets in your browser."
+    />
+    <link rel="canonical" href="__SITE_URL__/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      try {
+        if (localStorage.getItem("annotate-theme") === "dark") {
+          document.documentElement.classList.add("dark");
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
